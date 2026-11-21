@@ -65,17 +65,13 @@ These case studies draw on implemented platform engineering work, with organizat
 | [Document OCR with Python](https://github.com/truthofsource/azure-document-ocr-python) | Turn approved scanned documents into searchable text while preserving the original files. |
 | [Secure RAG AI Chatbot](https://github.com/truthofsource/secure-rag-ai-chatbot) | Help staff find trusted information and get cited AI answers from documents they are allowed to read. |
 | [AI-Assisted Employee Badge Generation (Python)](https://github.com/truthofsource/employee-badge-generation-python) | Turn authorized employee photos into consistent, print-ready badges with AI-assisted portrait preparation. |
-| [Deploying a Node.js API on Azure Functions](https://github.com/truthofsource/azure-nodejs-api-deployment) | Package and release the server code that was tested, without rebuilding it at the last minute. |
-| [Azure API Routes: Timesheets and Applications](https://github.com/truthofsource/azure-api-routes) | Show how employee timesheets and public applications reach the right server checks, with real route troubleshooting lessons. |
 | [Deploying React with Azure Static Web Apps](https://github.com/truthofsource/azure-react-static-web-apps) | Build the website once, then give each environment its own connection settings. |
-| [AI-Assisted Employee Badge Generation](https://github.com/truthofsource/employee-badge-generation) | Turn an approved employee photo into a consistent, print-ready badge. |
 
 ### Integration and Automation
 
 | Project | Focus |
 | --- | --- |
 | [Email Document Ingestion with Azure Logic Apps (Python)](https://github.com/truthofsource/azure-document-ingestion-python) | Automatically file selected email attachments and record where they came from. |
-| [Email Document Ingestion with Azure Logic Apps](https://github.com/truthofsource/azure-logic-apps-document-ingestion) | Automatically file selected email attachments and record where they came from. |
 | [Fowler Background Report Retrieval](https://github.com/truthofsource/fowler-background-report-retrieval) | Find the exact existing report, preserve its PDFs and recover interrupted saves with protected evidence access. |
 | [Gmail API Access and Provider MFA Recovery](https://github.com/truthofsource/gmail-api-access-and-mfa-recovery) | Help restore a business connection using the right email verification code. |
 
