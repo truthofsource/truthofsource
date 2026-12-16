@@ -51,6 +51,9 @@
 
 | Project | Focus |
 | --- | --- |
+| [Application Delivery and Rollback on Azure Kubernetes Service](https://github.com/truthofsource/azure-aks-helm-release) | Verify application routing, replica settings and rollback across three Helm revisions on AKS. |
+| [Building a RHEL Golden Image with Packer and Azure Compute Gallery](https://github.com/truthofsource/azure-rhel-golden-image) | Build a RHEL image with Packer and boot-test the exact Azure Compute Gallery version before promotion. |
+| [Hybrid Server Management and Patch Verification](https://github.com/truthofsource/hybrid-server-management-and-patching) | Verify Arc inventory, Azure canary patch results and WSUS client enrollment across three exercises. |
 | [Artifact Promotion & Verified Release](https://github.com/truthofsource/azure-artifact-promotion-and-release) | Promote the verified API/web packages without rebuilding, with a checked rollback path. |
 | [Reusable Terraform Modules and Safe Infrastructure Adoption](https://github.com/truthofsource/terraform-modules-and-safe-adoption) | Reuse cloud setup patterns without accidentally replacing the resources already in use. |
 | [Container Lifecycle on Azure: the CareBridge Worker](https://github.com/truthofsource/azure-container-lifecycle) | Follow a report worker from its code and Dockerfile to image checks, registry storage and deployment. |
@@ -66,6 +69,7 @@
 
 | Project | Focus |
 | --- | --- |
+| [Two-Tier Orders Application on Azure VMs](https://github.com/truthofsource/azure-two-tier-orders) | Verify the web-to-database network boundary and read-only PostgreSQL access on two Azure VMs. |
 | [Document OCR with Python](https://github.com/truthofsource/azure-document-ocr-python) | Turn approved scanned documents into searchable text while preserving the original files. |
 | [Secure RAG AI Chatbot](https://github.com/truthofsource/secure-rag-ai-chatbot) | Help staff find trusted information and get cited AI answers from documents they are allowed to read. |
 | [AI-Assisted Employee Badge Generation (Python)](https://github.com/truthofsource/employee-badge-generation-python) | Turn authorized employee photos into consistent, print-ready badges with AI-assisted portrait preparation. |
@@ -89,6 +93,7 @@
 
 | Project | Focus |
 | --- | --- |
+| [Windows 11 STIG Hardening with PowerShell and Tenable](https://github.com/truthofsource/azure-windows-11-stig-hardening) | Verify eleven Windows 11 STIG controls through manual changes, rollback, PowerShell remediation and Tenable audits. |
 | [RHEL 9 STIG Hardening with Tenable and Bash](https://github.com/truthofsource/rhel9-stig-hardening) | Verify eleven Linux security controls through manual remediation, rollback and repeatable Bash fixes. |
 | [Layered Security Testing: Trivy, Checkov, TruffleHog and OWASP ZAP](https://github.com/truthofsource/azure-devsecops-security-scanning) | Check for leaked passwords, unsafe cloud settings, insecure software and website access problems. |
 | [Azure Malware Scanning & File Quarantine](https://github.com/truthofsource/secure-serverless-document-processing) | Keep uploaded files unavailable until the correct file version passes its malware check. |
@@ -98,6 +103,8 @@
 
 | Project | Focus |
 | --- | --- |
+| [PostgreSQL to Azure SQL: Migrating and Verifying Orders Data](https://github.com/truthofsource/azure-sql-orders-modernization) | Database modernization from PostgreSQL to Azure SQL with data verification and read-only application access after cutover. |
+| [VMware ESXi to Azure Migration and Recovery](https://github.com/truthofsource/esxi-to-azure-migration-and-recovery) | Trace an ESXi migration through cutover reconciliation, isolated restore and Azure Backup verification. |
 | [Azure Key Vault Encryption Wrapper](https://github.com/truthofsource/azure-envelope-encryption) | Protect sensitive fields even if someone obtains a copy of the stored records. |
 | [Azure Backup & Recovery Engineering](https://github.com/truthofsource/azure-backup-and-recovery) | Recover the records, files, keys and settings the application needs to work. |
 | [Azure SQL Backup & Point-in-Time Recovery](https://github.com/truthofsource/azure-sql-backup-and-recovery) | Prepare to restore the database without putting the current records at risk. |
@@ -108,6 +115,7 @@
 
 | Project | Focus |
 | --- | --- |
+| [Verifying AWS Workload Access After a SailPoint Review](https://github.com/truthofsource/aws-workload-access-certification) | Trace a SailPoint review decision to separate AWS enforcement and verify the workload’s remaining permissions. |
 | [AWS Account and IAM Foundation](https://github.com/truthofsource/aws-account-and-iam-foundation) | Compare human, Jenkins and application permissions with allowed and denied operations. |
 | [Dynamic Credentials with Vault](https://github.com/truthofsource/aws-vault-dynamic-credentials) | Revoke a database lease and test both an open connection and a fresh login. |
 | [Service Authorization with Istio](https://github.com/truthofsource/aws-eks-istio-service-authorization) | Test mutual TLS and workload authorization separately. |
@@ -124,6 +132,7 @@
 
 | Project | Focus |
 | --- | --- |
+| [Building a RHEL 9 Golden AMI with EC2 Image Builder](https://github.com/truthofsource/aws-rhel-golden-ami) | Build and test a RHEL 9 AMI with EC2 Image Builder and verify its backing snapshot. |
 | [EKS GitOps and Workload IAM](https://github.com/truthofsource/aws-eks-gitops-workload-identity) | Reconcile deployments from Git and scope AWS permissions to a service account. |
 | [Blue-Green and Canary Delivery](https://github.com/truthofsource/aws-eks-progressive-delivery) | Compare manual promotion with a canary evaluated on real request samples. |
 | [Jenkins Artifact Delivery](https://github.com/truthofsource/aws-jenkins-artifact-troubleshooting) | Trace a missing build parameter and verify the S3 artifact byte for byte. |
@@ -162,6 +171,14 @@
 | --- | --- |
 | [SailPoint IdentityIQ Access Governance](https://github.com/truthofsource/sailpoint-identityiq-access-governance) | Detect conflicting invoice roles and verify the reviewer’s decision in Active Directory. |
 | [CyberArk Privileged Access and Recovery](https://github.com/truthofsource/cyberark-privileged-access-and-recovery) | Exercise Safe permissions and verify evidence from an isolated Vault restore. |
+
+### On-premises infrastructure
+
+#### On-premises storage and recovery
+
+| Project | Focus |
+| --- | --- |
+| [TrueNAS Storage and Verified File Recovery on Proxmox](https://github.com/truthofsource/truenas-storage-and-recovery) | Verify a single-file restore from ZFS and independently retrieve a TrueNAS configuration backup from B2. |
 
 ## Tech stack
 
