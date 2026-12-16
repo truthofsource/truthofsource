@@ -148,29 +148,64 @@
 
 ## Tech stack
 
+**Azure**
+
 <p>
   <img alt="Microsoft Azure" src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square" />
-  <img alt="Microsoft Entra ID" src="https://img.shields.io/badge/Microsoft_Entra_ID-005BA1?style=flat-square" />
-  <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat-square" />
-  <img alt="Terraform" src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" />
-  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-</p>
-
-<p>
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-417E38?style=flat-square&logo=nodedotjs&logoColor=white" />
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-235A97?style=flat-square" />
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white" />
-  <img alt="SQL" src="https://img.shields.io/badge/SQL-00618A?style=flat-square" />
-</p>
-
-<p>
   <img alt="Azure Private Link" src="https://img.shields.io/badge/Azure_Private_Link-006E8A?style=flat-square" />
   <img alt="Azure Private DNS" src="https://img.shields.io/badge/Azure_Private_DNS-006E8A?style=flat-square" />
   <img alt="Azure Key Vault" src="https://img.shields.io/badge/Azure_Key_Vault-176B42?style=flat-square" />
   <img alt="Defender for Cloud" src="https://img.shields.io/badge/Defender_for_Cloud-176B42?style=flat-square" />
+</p>
+
+**AWS**
+
+<p>
+  <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat-square" />
+  <img alt="IAM Identity Center" src="https://img.shields.io/badge/IAM_Identity_Center-65348B?style=flat-square" />
+  <img alt="Transit Gateway" src="https://img.shields.io/badge/Transit_Gateway-633693?style=flat-square" />
+  <img alt="Amazon EKS" src="https://img.shields.io/badge/Amazon_EKS-326CE5?style=flat-square&amp;logo=kubernetes&amp;logoColor=white" />
+  <img alt="CloudWatch" src="https://img.shields.io/badge/CloudWatch-934372?style=flat-square" />
+  <img alt="AWS Backup" src="https://img.shields.io/badge/AWS_Backup-256D46?style=flat-square" />
+</p>
+
+**Identity and access**
+
+<p>
+  <img alt="Microsoft Entra ID" src="https://img.shields.io/badge/Microsoft_Entra_ID-005BA1?style=flat-square" />
+  <img alt="SailPoint IdentityIQ" src="https://img.shields.io/badge/SailPoint_IdentityIQ-005C76?style=flat-square" />
+  <img alt="CyberArk" src="https://img.shields.io/badge/CyberArk-164B76?style=flat-square" />
+  <img alt="HashiCorp Vault" src="https://img.shields.io/badge/HashiCorp_Vault-333333?style=flat-square&amp;logo=vault&amp;logoColor=white" />
+</p>
+
+**Infrastructure and delivery**
+
+<p>
+  <img alt="Terraform" src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&amp;logo=terraform&amp;logoColor=white" />
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-1866AA?style=flat-square&amp;logo=githubactions&amp;logoColor=white" />
+  <img alt="Jenkins" src="https://img.shields.io/badge/Jenkins-99382F?style=flat-square&amp;logo=jenkins&amp;logoColor=white" />
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-126691?style=flat-square&amp;logo=docker&amp;logoColor=white" />
+  <img alt="Argo CD" src="https://img.shields.io/badge/Argo_CD-A14128?style=flat-square&amp;logo=argo&amp;logoColor=white" />
+  <img alt="Istio" src="https://img.shields.io/badge/Istio-4053A3?style=flat-square&amp;logo=istio&amp;logoColor=white" />
+</p>
+
+**Observability**
+
+<p>
+  <img alt="Prometheus" src="https://img.shields.io/badge/Prometheus-A63824?style=flat-square&amp;logo=prometheus&amp;logoColor=white" />
+  <img alt="Grafana" src="https://img.shields.io/badge/Grafana-924513?style=flat-square&amp;logo=grafana&amp;logoColor=white" />
+  <img alt="Microsoft Sentinel" src="https://img.shields.io/badge/Microsoft_Sentinel-005A9E?style=flat-square" />
+</p>
+
+**Languages and systems**
+
+<p>
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-417E38?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" />
+  <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-235A97?style=flat-square" />
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-333333?style=flat-square&amp;logo=linux&amp;logoColor=white" />
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-00618A?style=flat-square" />
 </p>
 
 | Area | Tools and practices |
