@@ -79,6 +79,7 @@
 
 | Project | Focus |
 | --- | --- |
+| [Dropbox to Azure Document Intake](https://github.com/truthofsource/dropbox-to-azure-document-intake) | Design an ETL pipeline that loads Dropbox files into private Azure storage, checks them for malware, and extracts text for authorized staff. |
 | [Email Document Ingestion with Azure Logic Apps (Python)](https://github.com/truthofsource/azure-document-ingestion-python) | Automatically file selected email attachments and record where they came from. |
 | [Fowler Background Report Retrieval](https://github.com/truthofsource/fowler-background-report-retrieval) | Find the exact existing report, preserve its PDFs and recover interrupted saves with protected evidence access. |
 | [Gmail API Access and Provider MFA Recovery](https://github.com/truthofsource/gmail-api-access-and-mfa-recovery) | Help restore a business connection using the right email verification code. |
