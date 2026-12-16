@@ -141,6 +141,14 @@
 
 ### Hybrid identity projects
 
+#### Directory services and certificate management
+
+| Project | Focus |
+| --- | --- |
+| [Active Directory employee lifecycle](https://github.com/truthofsource/active-directory-employee-lifecycle) | Verify onboarding, department transfers and offboarding against the same Active Directory account. |
+| [Private PKI with Active Directory Certificate Services](https://github.com/truthofsource/ad-cs-private-pki) | Verify certificate issuance, revocation and offline root CA recovery with Active Directory Certificate Services. |
+| [Hybrid Identity Provisioning with Microsoft Entra Cloud Sync](https://github.com/truthofsource/entra-hybrid-cloud-sync) | Validate scoped provisioning, troubleshoot failed exports and verify offboarding across AD and Microsoft Entra ID. |
+
 #### Identity governance and privileged access
 
 | Project | Focus |
