@@ -26,24 +26,28 @@
 | [Layered Security Testing](https://github.com/truthofsource/azure-devsecops-security-scanning) | Trivy, Checkov, TruffleHog and authenticated ZAP. |
 | [Artifact Promotion & Verified Release](https://github.com/truthofsource/azure-artifact-promotion-and-release) | Build once, verify exact packages and prepare rollback. |
 | [Azure SQL Backup & Point-in-Time Recovery](https://github.com/truthofsource/azure-sql-backup-and-recovery) | Restore a database to an earlier point in time and validate recovery in isolation. |
+| [Hybrid Networking with Transit Gateway](https://github.com/truthofsource/aws-hybrid-transit-gateway) | Verify private connectivity, return routes and isolation between spokes. |
+| [Cross-Region Backup and Timed Recovery](https://github.com/truthofsource/aws-cross-region-backup-recovery) | Measure usable recovery and reconcile missing acknowledged writes. |
 
-## Projects by domain
+## Projects by cloud and domain
 
-These case studies draw on implemented platform engineering work, with organization details removed. Each explains the business problem, how the solution works, what was tested and how the design could grow. Local examples, screenshots and technical guides are included.
+[Azure](#azure-projects) · [AWS](#aws-projects) · [Hybrid identity](#hybrid-identity-projects)
 
-### Identity and Access
+### Azure projects
+
+#### Identity and Access
 
 | Project | Focus |
 | --- | --- |
 | [Cloud Identity & Access Automation](https://github.com/truthofsource/cloud-identity-access-automation) | Give people the access they need, and remove it reliably when their role changes. |
 
-### Networking
+#### Networking
 
 | Project | Focus |
 | --- | --- |
 | [Azure Hub-and-Spoke Networking](https://github.com/truthofsource/azure-hub-spoke-networking) | Separate application networks while keeping shared connections organized. |
 
-### Infrastructure and Delivery
+#### Infrastructure and Delivery
 
 | Project | Focus |
 | --- | --- |
@@ -52,13 +56,13 @@ These case studies draw on implemented platform engineering work, with organizat
 | [Container Lifecycle on Azure: the CareBridge Worker](https://github.com/truthofsource/azure-container-lifecycle) | Follow a report worker from its code and Dockerfile to image checks, registry storage and deployment. |
 | [Backstage Developer Portal on Azure](https://github.com/truthofsource/azure-backstage-developer-portal) | Help engineers find systems, their owners, operating instructions and release information. |
 
-### FinOps and Governance
+#### FinOps and Governance
 
 | Project | Focus |
 | --- | --- |
 | [Azure Cost Visibility, Tagging and FinOps](https://github.com/truthofsource/azure-cost-visibility-tagging-and-finops) | Explain spending, connect resources to owners and review cost-saving changes before making them. |
 
-### Applications and AI
+#### Applications and AI
 
 | Project | Focus |
 | --- | --- |
@@ -67,7 +71,7 @@ These case studies draw on implemented platform engineering work, with organizat
 | [AI-Assisted Employee Badge Generation (Python)](https://github.com/truthofsource/employee-badge-generation-python) | Turn authorized employee photos into consistent, print-ready badges with AI-assisted portrait preparation. |
 | [Deploying React with Azure Static Web Apps](https://github.com/truthofsource/azure-react-static-web-apps) | Build the website once, then give each environment its own connection settings. |
 
-### Integration and Automation
+#### Integration and Automation
 
 | Project | Focus |
 | --- | --- |
@@ -75,26 +79,72 @@ These case studies draw on implemented platform engineering work, with organizat
 | [Fowler Background Report Retrieval](https://github.com/truthofsource/fowler-background-report-retrieval) | Find the exact existing report, preserve its PDFs and recover interrupted saves with protected evidence access. |
 | [Gmail API Access and Provider MFA Recovery](https://github.com/truthofsource/gmail-api-access-and-mfa-recovery) | Help restore a business connection using the right email verification code. |
 
-### Monitoring and Detection
+#### Monitoring and Detection
 
 | Project | Focus |
 | --- | --- |
 | [Sentinel Detection & Incident Response](https://github.com/truthofsource/azure-sentinel-detection-and-incident-response) | Collect application security logs, investigate detections and exercise incident response. |
 
-### Security Testing and Malware Protection
+#### Security Testing and Malware Protection
 
 | Project | Focus |
 | --- | --- |
 | [Layered Security Testing: Trivy, Checkov, TruffleHog and OWASP ZAP](https://github.com/truthofsource/azure-devsecops-security-scanning) | Check for leaked passwords, unsafe cloud settings, insecure software and website access problems. |
 | [Azure Malware Scanning & File Quarantine](https://github.com/truthofsource/secure-serverless-document-processing) | Keep uploaded files unavailable until the correct file version passes its malware check. |
+| [AI-Assisted Terraform Remediation](https://github.com/truthofsource/azure-ai-assisted-terraform-remediation) | Review storage findings and verify a human-approved saved plan. |
 
-### Storage, Data Protection and Recovery
+#### Storage, Data Protection and Recovery
 
 | Project | Focus |
 | --- | --- |
 | [Azure Key Vault Encryption Wrapper](https://github.com/truthofsource/azure-envelope-encryption) | Protect sensitive fields even if someone obtains a copy of the stored records. |
 | [Azure Backup & Recovery Engineering](https://github.com/truthofsource/azure-backup-and-recovery) | Recover the records, files, keys and settings the application needs to work. |
 | [Azure SQL Backup & Point-in-Time Recovery](https://github.com/truthofsource/azure-sql-backup-and-recovery) | Prepare to restore the database without putting the current records at risk. |
+
+### AWS projects
+
+#### Identity and security
+
+| Project | Focus |
+| --- | --- |
+| [AWS Account and IAM Foundation](https://github.com/truthofsource/aws-account-and-iam-foundation) | Compare human, Jenkins and application permissions with allowed and denied operations. |
+| [Dynamic Credentials with Vault](https://github.com/truthofsource/aws-vault-dynamic-credentials) | Revoke a database lease and test both an open connection and a fresh login. |
+| [Service Authorization with Istio](https://github.com/truthofsource/aws-eks-istio-service-authorization) | Test mutual TLS and workload authorization separately. |
+
+#### Networking, infrastructure and governance
+
+| Project | Focus |
+| --- | --- |
+| [Hybrid Networking with Transit Gateway](https://github.com/truthofsource/aws-hybrid-transit-gateway) | Verify private connectivity, return routes and isolation between spokes. |
+| [Terraform Network Guardrails](https://github.com/truthofsource/aws-terraform-network-guardrails) | Evaluate network policy and diagnose a regional quota that stopped provisioning. |
+| [FinOps Reporting and Safe Cleanup](https://github.com/truthofsource/aws-finops-reporting-safe-cleanup) | Reconcile estimated charges and check which resources qualify for retirement. |
+
+#### Containers and delivery
+
+| Project | Focus |
+| --- | --- |
+| [EKS GitOps and Workload IAM](https://github.com/truthofsource/aws-eks-gitops-workload-identity) | Reconcile deployments from Git and scope AWS permissions to a service account. |
+| [Blue-Green and Canary Delivery](https://github.com/truthofsource/aws-eks-progressive-delivery) | Compare manual promotion with a canary evaluated on real request samples. |
+| [Jenkins Artifact Delivery](https://github.com/truthofsource/aws-jenkins-artifact-troubleshooting) | Trace a missing build parameter and verify the S3 artifact byte for byte. |
+| [Docker Troubleshooting on EC2](https://github.com/truthofsource/aws-docker-container-troubleshooting) | Distinguish listener, storage, scrape and memory failures with independent probes. |
+
+#### Reliability, observability and recovery
+
+| Project | Focus |
+| --- | --- |
+| [Orders Observability and SLOs](https://github.com/truthofsource/aws-orders-observability-slos) | Measure response correctness and latency across an application and its database. |
+| [Event-Driven Service Repair](https://github.com/truthofsource/aws-event-driven-service-repair) | Deduplicate repair requests and verify service health after dispatch. |
+| [Cross-Region Backup and Timed Recovery](https://github.com/truthofsource/aws-cross-region-backup-recovery) | Measure usable recovery and reconcile missing acknowledged writes. |
+| [Multi-Region Active-Active Orders](https://github.com/truthofsource/aws-active-active-orders) | Exercise regional availability and inspect competing writes across replicas. |
+
+### Hybrid identity projects
+
+#### Identity governance and privileged access
+
+| Project | Focus |
+| --- | --- |
+| [SailPoint IdentityIQ Access Governance](https://github.com/truthofsource/sailpoint-identityiq-access-governance) | Detect conflicting invoice roles and verify the reviewer’s decision in Active Directory. |
+| [CyberArk Privileged Access and Recovery](https://github.com/truthofsource/cyberark-privileged-access-and-recovery) | Exercise Safe permissions and verify evidence from an isolated Vault restore. |
 
 ## Tech stack
 
@@ -132,6 +182,11 @@ These case studies draw on implemented platform engineering work, with organizat
 | Delivery & security testing | GitHub Actions, Terraform, Docker, ACR, Trivy, Checkov, TruffleHog, OWASP ZAP, SBOMs, verified artifact promotion and rollback |
 | Data protection & security monitoring | Envelope encryption, AES-256-GCM, RSA-OAEP-256 key wrapping, Defender for Storage, Defender for Cloud posture reviews, storage/Key Vault audit logs |
 | Operations & recovery | Application Insights, Log Analytics, KQL, PowerShell, Python, Azure CLI, Linux, backup/restore testing and runbooks |
+| AWS identity and networking | IAM Identity Center, STS, Control Tower, Transit Gateway, Site-to-Site VPN, VPC Flow Logs |
+| AWS applications and data | EC2, EKS Pod Identity, API Gateway, Lambda, S3, DynamoDB global tables, RDS PostgreSQL |
+| Platform delivery and reliability | Jenkins, Docker Compose, Argo CD, Argo Rollouts, Istio, Open Policy Agent, Prometheus, Grafana |
+| AWS operations and recovery | CloudWatch, EventBridge, Systems Manager, AWS Backup, Cost Explorer |
+| Hybrid identity | Active Directory, SailPoint IdentityIQ, CyberArk Digital Vault and Privileged Session Manager |
 
 ## Networking and security
 
