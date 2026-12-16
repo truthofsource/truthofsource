@@ -90,7 +90,7 @@
 | --- | --- |
 | [Sentinel Detection & Incident Response](https://github.com/truthofsource/azure-sentinel-detection-and-incident-response) | Collect application security logs, investigate detections and exercise incident response. |
 
-#### Security Scanning and Malware Protection
+#### Security Testing and Malware Protection
 
 | Project | Focus |
 | --- | --- |
@@ -252,7 +252,7 @@
 | Cloud networking | Hub-and-spoke VNets, VNet peering, subnet segmentation, NSGs, Private Link, Azure Private DNS, service endpoints, DNS/TLS troubleshooting |
 | Workload security | Managed identities, OIDC federation, scoped Azure permissions, Azure Key Vault, HashiCorp Vault, encryption and audit logging |
 | Cloud & applications | Azure Functions, Azure SQL, Blob/Queue Storage, Logic Apps, Event Grid, React/TypeScript, Node.js, REST APIs |
-| Delivery & security scanning | GitHub Actions, Terraform, Docker, ACR, Trivy, Checkov, TruffleHog, OWASP ZAP, SBOMs, verified artifact promotion and rollback |
+| Delivery & security testing | GitHub Actions, Terraform, Docker, ACR, Trivy, Checkov, TruffleHog, OWASP ZAP, SBOMs, verified artifact promotion and rollback |
 | Data protection & security monitoring | Envelope encryption, AES-256-GCM, RSA-OAEP-256 key wrapping, Defender for Storage, Defender for Cloud posture reviews, storage/Key Vault audit logs |
 | Operations & recovery | Application Insights, Log Analytics, KQL, PowerShell, Python, Azure CLI, Linux, backup/restore testing and runbooks |
 | AWS identity and networking | IAM Identity Center, STS, Control Tower, Transit Gateway, Site-to-Site VPN, VPC Flow Logs |
