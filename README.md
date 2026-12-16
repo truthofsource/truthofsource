@@ -185,16 +185,18 @@
   <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-1866AA?style=flat-square&amp;logo=githubactions&amp;logoColor=white" />
   <img alt="Jenkins" src="https://img.shields.io/badge/Jenkins-99382F?style=flat-square&amp;logo=jenkins&amp;logoColor=white" />
   <img alt="Docker" src="https://img.shields.io/badge/Docker-126691?style=flat-square&amp;logo=docker&amp;logoColor=white" />
+  <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&amp;logo=kubernetes&amp;logoColor=white" />
   <img alt="Argo CD" src="https://img.shields.io/badge/Argo_CD-A14128?style=flat-square&amp;logo=argo&amp;logoColor=white" />
   <img alt="Istio" src="https://img.shields.io/badge/Istio-4053A3?style=flat-square&amp;logo=istio&amp;logoColor=white" />
 </p>
 
-**Observability**
+**Monitoring and security**
 
 <p>
   <img alt="Prometheus" src="https://img.shields.io/badge/Prometheus-A63824?style=flat-square&amp;logo=prometheus&amp;logoColor=white" />
   <img alt="Grafana" src="https://img.shields.io/badge/Grafana-924513?style=flat-square&amp;logo=grafana&amp;logoColor=white" />
   <img alt="Microsoft Sentinel" src="https://img.shields.io/badge/Microsoft_Sentinel-005A9E?style=flat-square" />
+  <img alt="Tenable Nessus" src="https://img.shields.io/badge/Tenable_Nessus-174A70?style=flat-square&amp;logo=tenable&amp;logoColor=white" />
 </p>
 
 **Languages and systems**
