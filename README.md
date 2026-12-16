@@ -141,6 +141,13 @@
 
 ### Hybrid identity projects
 
+#### Workforce and workload federation
+
+| Project | Focus |
+| --- | --- |
+| [Workforce Access to AWS with Microsoft Entra ID](https://github.com/truthofsource/entra-aws-workforce-federation) | Verify employee sign-in, SCIM provisioning, AWS permissions and offboarding with Microsoft Entra ID. |
+| [Azure DevOps to AWS with Workload Federation](https://github.com/truthofsource/azure-devops-aws-workload-federation) | Use an Azure DevOps service connection to assume an AWS role and verify a Terraform plan with temporary credentials. |
+
 #### Directory services and certificate management
 
 | Project | Focus |
@@ -193,6 +200,7 @@
 <p>
   <img alt="Terraform" src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&amp;logo=terraform&amp;logoColor=white" />
   <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-1866AA?style=flat-square&amp;logo=githubactions&amp;logoColor=white" />
+  <img alt="Azure DevOps" src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square" />
   <img alt="Jenkins" src="https://img.shields.io/badge/Jenkins-99382F?style=flat-square&amp;logo=jenkins&amp;logoColor=white" />
   <img alt="Docker" src="https://img.shields.io/badge/Docker-126691?style=flat-square&amp;logo=docker&amp;logoColor=white" />
   <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&amp;logo=kubernetes&amp;logoColor=white" />
