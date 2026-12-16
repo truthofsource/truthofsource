@@ -20,10 +20,10 @@
 
 | Project | Focus |
 | --- | --- |
-| [Cloud Identity & Access Automation](https://github.com/truthofsource/cloud-identity-access-automation) | Identity lifecycle, least privilege and application access. |
+| [Microsoft Entra Enterprise Application SSO and Role-Based Access](https://github.com/truthofsource/entra-workforce-application-sso) | Set up workforce single sign-on and verify who can read a protected API. |
 | [Azure Hub-and-Spoke Networking](https://github.com/truthofsource/azure-hub-spoke-networking) | Network layout, private access and DNS troubleshooting. |
 | [Sentinel Detection & Incident Response](https://github.com/truthofsource/azure-sentinel-detection-and-incident-response) | Application logs, detections and incident handling. |
-| [Layered Security Testing](https://github.com/truthofsource/azure-devsecops-security-scanning) | Trivy, Checkov, TruffleHog and authenticated ZAP. |
+| [Layered Security Scanning](https://github.com/truthofsource/azure-devsecops-security-scanning) | Trivy, Checkov, TruffleHog and authenticated ZAP. |
 | [Artifact Promotion & Verified Release](https://github.com/truthofsource/azure-artifact-promotion-and-release) | Build once, verify exact packages and prepare rollback. |
 | [Azure SQL Backup & Point-in-Time Recovery](https://github.com/truthofsource/azure-sql-backup-and-recovery) | Restore a database to an earlier point in time and validate recovery in isolation. |
 | [Hybrid Hub-and-Spoke Networking with AWS Transit Gateway and Site-to-Site VPN](https://github.com/truthofsource/aws-hybrid-transit-gateway) | Verify private connectivity, return routes and isolation between spokes. |
@@ -39,7 +39,7 @@
 
 | Project | Focus |
 | --- | --- |
-| [Cloud Identity & Access Automation](https://github.com/truthofsource/cloud-identity-access-automation) | Give people the access they need, and remove it reliably when their role changes. |
+| [Microsoft Entra Enterprise Application SSO and Role-Based Access](https://github.com/truthofsource/entra-workforce-application-sso) | Register the portal and API, assign users and groups to app roles, and verify allowed and denied access. |
 
 #### Networking
 
@@ -90,13 +90,13 @@
 | --- | --- |
 | [Sentinel Detection & Incident Response](https://github.com/truthofsource/azure-sentinel-detection-and-incident-response) | Collect application security logs, investigate detections and exercise incident response. |
 
-#### Security Testing and Malware Protection
+#### Security Scanning and Malware Protection
 
 | Project | Focus |
 | --- | --- |
 | [Windows 11 STIG Hardening with PowerShell and Tenable](https://github.com/truthofsource/azure-windows-11-stig-hardening) | Verify eleven Windows 11 STIG controls through manual changes, rollback, PowerShell remediation and Tenable audits. |
 | [RHEL 9 STIG Hardening with Tenable and Bash](https://github.com/truthofsource/rhel9-stig-hardening) | Verify eleven Linux security controls through manual remediation, rollback and repeatable Bash fixes. |
-| [Layered Security Testing: Trivy, Checkov, TruffleHog and OWASP ZAP](https://github.com/truthofsource/azure-devsecops-security-scanning) | Check for leaked passwords, unsafe cloud settings, insecure software and website access problems. |
+| [Layered Security Scanning: Trivy, Checkov, TruffleHog and OWASP ZAP](https://github.com/truthofsource/azure-devsecops-security-scanning) | Check for leaked passwords, unsafe cloud settings, insecure software and website access problems. |
 | [Azure Malware Scanning & File Quarantine](https://github.com/truthofsource/secure-serverless-document-processing) | Keep uploaded files unavailable until the correct file version passes its malware check. |
 | [AI-Assisted Terraform Remediation](https://github.com/truthofsource/azure-ai-assisted-terraform-remediation) | Review storage findings and verify a human-approved saved plan. |
 
@@ -252,7 +252,7 @@
 | Cloud networking | Hub-and-spoke VNets, VNet peering, subnet segmentation, NSGs, Private Link, Azure Private DNS, service endpoints, DNS/TLS troubleshooting |
 | Workload security | Managed identities, OIDC federation, scoped Azure permissions, Azure Key Vault, HashiCorp Vault, encryption and audit logging |
 | Cloud & applications | Azure Functions, Azure SQL, Blob/Queue Storage, Logic Apps, Event Grid, React/TypeScript, Node.js, REST APIs |
-| Delivery & security testing | GitHub Actions, Terraform, Docker, ACR, Trivy, Checkov, TruffleHog, OWASP ZAP, SBOMs, verified artifact promotion and rollback |
+| Delivery & security scanning | GitHub Actions, Terraform, Docker, ACR, Trivy, Checkov, TruffleHog, OWASP ZAP, SBOMs, verified artifact promotion and rollback |
 | Data protection & security monitoring | Envelope encryption, AES-256-GCM, RSA-OAEP-256 key wrapping, Defender for Storage, Defender for Cloud posture reviews, storage/Key Vault audit logs |
 | Operations & recovery | Application Insights, Log Analytics, KQL, PowerShell, Python, Azure CLI, Linux, backup/restore testing and runbooks |
 | AWS identity and networking | IAM Identity Center, STS, Control Tower, Transit Gateway, Site-to-Site VPN, VPC Flow Logs |
