@@ -89,6 +89,7 @@
 
 | Project | Focus |
 | --- | --- |
+| [RHEL 9 STIG Hardening with Tenable and Bash](https://github.com/truthofsource/rhel9-stig-hardening) | Verify eleven Linux security controls through manual remediation, rollback and repeatable Bash fixes. |
 | [Layered Security Testing: Trivy, Checkov, TruffleHog and OWASP ZAP](https://github.com/truthofsource/azure-devsecops-security-scanning) | Check for leaked passwords, unsafe cloud settings, insecure software and website access problems. |
 | [Azure Malware Scanning & File Quarantine](https://github.com/truthofsource/secure-serverless-document-processing) | Keep uploaded files unavailable until the correct file version passes its malware check. |
 | [AI-Assisted Terraform Remediation](https://github.com/truthofsource/azure-ai-assisted-terraform-remediation) | Review storage findings and verify a human-approved saved plan. |
@@ -132,6 +133,7 @@
 
 | Project | Focus |
 | --- | --- |
+| [Three-Tier Orders on AWS](https://github.com/truthofsource/aws-three-tier-orders) | Deploy an Orders application on EC2, roll back a release and verify web-tier failover. |
 | [Orders Observability and SLOs](https://github.com/truthofsource/aws-orders-observability-slos) | Measure response correctness and latency across an application and its database. |
 | [Event-Driven Service Repair](https://github.com/truthofsource/aws-event-driven-service-repair) | Deduplicate repair requests and verify service health after dispatch. |
 | [Cross-Region Backup and Timed Recovery](https://github.com/truthofsource/aws-cross-region-backup-recovery) | Measure usable recovery and reconcile missing acknowledged writes. |
