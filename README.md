@@ -143,11 +143,11 @@
 
 | Project | Focus |
 | --- | --- |
-| [Three-Tier Orders on AWS](https://github.com/truthofsource/aws-three-tier-orders) | Deploy an Orders application on EC2, roll back a release and verify web-tier failover. |
-| [Application Observability and SLOs with Prometheus and Grafana](https://github.com/truthofsource/aws-orders-observability-slos) | Measure response correctness and latency across an application and its database. |
+| [Three-Tier Web Application Architecture on AWS](https://github.com/truthofsource/aws-three-tier-web-architecture) | Trace requests through three tiers on EC2, roll back a release and verify web-tier failover. |
+| [Application Observability and SLOs with Prometheus and Grafana](https://github.com/truthofsource/aws-application-observability-slos) | Measure response correctness and latency across an application and its database. |
 | [Event-Driven Service Recovery with CloudWatch and Systems Manager](https://github.com/truthofsource/aws-event-driven-service-repair) | Deduplicate repair requests and verify service health after dispatch. |
 | [AWS Disaster Recovery with Cross-Region Backups and Recovery Time Testing](https://github.com/truthofsource/aws-cross-region-backup-recovery) | Measure usable recovery and reconcile missing acknowledged writes. |
-| [Multi-Region Active-Active Architecture and Failover Testing on AWS](https://github.com/truthofsource/aws-active-active-orders) | Exercise regional availability and inspect competing writes across replicas. |
+| [Multi-Region Active-Active Architecture on AWS](https://github.com/truthofsource/aws-multi-region-active-active-architecture) | Exercise regional availability and inspect competing writes across replicas. |
 
 ### Hybrid identity projects
 
