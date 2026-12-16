@@ -116,7 +116,7 @@
 
 | Project | Focus |
 | --- | --- |
-| [Verifying AWS Workload Access After a SailPoint Review](https://github.com/truthofsource/aws-workload-access-certification) | Trace a SailPoint review decision to separate AWS enforcement and verify the workload’s remaining permissions. |
+| [AWS Non-Human Identity (NHI) Access Reviews with SailPoint IIQ](https://github.com/truthofsource/aws-workload-access-certification) | Review AWS workload permissions in SailPoint IIQ, then verify which permissions the non-human identity (NHI) retains after an operator applies the decision in AWS. |
 | [AWS Account and IAM Foundation](https://github.com/truthofsource/aws-account-and-iam-foundation) | Compare human, Jenkins and application permissions with allowed and denied operations. |
 | [Dynamic Credentials with Vault](https://github.com/truthofsource/aws-vault-dynamic-credentials) | Revoke a database lease and test both an open connection and a fresh login. |
 | [Service Authorization with Istio](https://github.com/truthofsource/aws-eks-istio-service-authorization) | Test mutual TLS and workload authorization separately. |
