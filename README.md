@@ -21,6 +21,8 @@
 | Project | Focus |
 | --- | --- |
 | [Microsoft Entra Enterprise Application SSO and Role-Based Access](https://github.com/truthofsource/entra-workforce-application-sso) | Set up workforce single sign-on and verify who can read a protected API. |
+| [SailPoint IdentityIQ Access Governance](https://github.com/truthofsource/sailpoint-identityiq-access-governance) | Review conflicting invoice roles and verify the resulting access in Active Directory. |
+| [CyberArk Privileged Access and Recovery](https://github.com/truthofsource/cyberark-privileged-access-and-recovery) | Verify Safe permissions, review recorded privileged sessions, and check an isolated Digital Vault restore. |
 | [Azure Hub-and-Spoke Networking](https://github.com/truthofsource/azure-hub-spoke-networking) | Network layout, private access and DNS troubleshooting. |
 | [Sentinel Detection & Incident Response](https://github.com/truthofsource/azure-sentinel-detection-and-incident-response) | Application logs, detections and incident handling. |
 | [Layered Security Scanning](https://github.com/truthofsource/azure-devsecops-security-scanning) | Trivy, Checkov, TruffleHog and authenticated ZAP. |
@@ -31,7 +33,7 @@
 
 ## Projects by cloud and domain
 
-[Azure](#azure-projects) · [AWS](#aws-projects) · [Hybrid identity](#hybrid-identity-projects)
+[Azure](#azure-projects) · [AWS](#aws-projects) · [Hybrid identity](#hybrid-identity-projects) · [SailPoint](#sailpoint-projects) · [CyberArk](#cyberark-projects)
 
 ### Azure projects
 
@@ -166,11 +168,17 @@
 | [Private PKI with Active Directory Certificate Services](https://github.com/truthofsource/ad-cs-private-pki) | Verify certificate issuance, revocation and offline root CA recovery with Active Directory Certificate Services. |
 | [Hybrid Identity Provisioning with Microsoft Entra Cloud Sync](https://github.com/truthofsource/entra-hybrid-cloud-sync) | Validate scoped provisioning, troubleshoot failed exports and verify offboarding across AD and Microsoft Entra ID. |
 
-#### Identity governance and privileged access
+#### SailPoint projects
 
 | Project | Focus |
 | --- | --- |
 | [SailPoint IdentityIQ Access Governance](https://github.com/truthofsource/sailpoint-identityiq-access-governance) | Detect conflicting invoice roles and verify the reviewer’s decision in Active Directory. |
+| [AWS Non-Human Identity (NHI) Access Reviews with SailPoint IIQ](https://github.com/truthofsource/aws-workload-access-certification) | Review AWS workload permissions in SailPoint IIQ, then verify which permissions the non-human identity (NHI) retains after an operator applies the decision in AWS. |
+
+#### CyberArk projects
+
+| Project | Focus |
+| --- | --- |
 | [CyberArk Privileged Access and Recovery](https://github.com/truthofsource/cyberark-privileged-access-and-recovery) | Exercise Safe permissions and verify evidence from an isolated Vault restore. |
 
 ### On-premises infrastructure
