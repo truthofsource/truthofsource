@@ -57,6 +57,7 @@
 | [Building a RHEL Golden Image with Packer and Azure Compute Gallery](https://github.com/truthofsource/azure-rhel-golden-image) | Build a RHEL image with Packer and boot-test the exact Azure Compute Gallery version before promotion. |
 | [Hybrid Server Management and Patch Verification](https://github.com/truthofsource/hybrid-server-management-and-patching) | Verify Arc inventory, Azure canary patch results and WSUS client enrollment across three exercises. |
 | [Artifact Promotion & Verified Release](https://github.com/truthofsource/azure-artifact-promotion-and-release) | Promote the verified API/web packages without rebuilding, with a checked rollback path. |
+| [Jira Service Intake and Change Management](https://github.com/truthofsource/jira-service-intake-and-change-management) | Trace staff requests through engineering handoff, Azure investigation and verified production release. |
 | [Reusable Terraform Modules and Safe Infrastructure Adoption](https://github.com/truthofsource/terraform-modules-and-safe-adoption) | Reuse cloud setup patterns without accidentally replacing the resources already in use. |
 | [Container Lifecycle on Azure: the CareBridge Worker](https://github.com/truthofsource/azure-container-lifecycle) | Follow a report worker from its code and Dockerfile to image checks, registry storage and deployment. |
 | [Backstage Developer Portal on Azure](https://github.com/truthofsource/azure-backstage-developer-portal) | Help engineers find systems, their owners, operating instructions and release information. |
@@ -228,6 +229,7 @@
   <img alt="Terraform" src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&amp;logo=terraform&amp;logoColor=white" />
   <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-1866AA?style=flat-square&amp;logo=githubactions&amp;logoColor=white" />
   <img alt="Azure DevOps" src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square" />
+  <img alt="Jira" src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&amp;logo=jira&amp;logoColor=white" />
   <img alt="Jenkins" src="https://img.shields.io/badge/Jenkins-99382F?style=flat-square&amp;logo=jenkins&amp;logoColor=white" />
   <img alt="Docker" src="https://img.shields.io/badge/Docker-126691?style=flat-square&amp;logo=docker&amp;logoColor=white" />
   <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&amp;logo=kubernetes&amp;logoColor=white" />
