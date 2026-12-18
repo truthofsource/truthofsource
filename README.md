@@ -74,6 +74,7 @@
 | [Two-Tier Orders Application on Azure VMs](https://github.com/truthofsource/azure-two-tier-orders) | Verify the web-to-database network boundary and read-only PostgreSQL access on two Azure VMs. |
 | [Document OCR with Python](https://github.com/truthofsource/azure-document-ocr-python) | Turn approved scanned documents into searchable text while preserving the original files. |
 | [Secure RAG AI Chatbot](https://github.com/truthofsource/secure-rag-ai-chatbot) | Help staff find trusted information and get cited AI answers from documents they are allowed to read. |
+| [Azure AI Inventory Tracker](https://github.com/truthofsource/azure-ai-inventory-tracker) | Track sales and shipments, prevent duplicate stock deductions, and draft restock recommendations with Azure OpenAI. |
 | [AI-Assisted Employee Badge Generation (Python)](https://github.com/truthofsource/employee-badge-generation-python) | Turn authorized employee photos into consistent, print-ready badges with AI-assisted portrait preparation. |
 | [Deploying React with Azure Static Web Apps](https://github.com/truthofsource/azure-react-static-web-apps) | Build the website once, then give each environment its own connection settings. |
 
