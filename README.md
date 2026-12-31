@@ -25,11 +25,11 @@
 | [CyberArk Privileged Access and Recovery](https://github.com/truthofsource/cyberark-privileged-access-and-recovery) | Verify Safe permissions, review recorded privileged sessions, and check an isolated Digital Vault restore. |
 | [Azure Hub-and-Spoke Networking](https://github.com/truthofsource/azure-hub-spoke-networking) | Network layout, private access and DNS troubleshooting. |
 | [Sentinel Detection & Incident Response](https://github.com/truthofsource/azure-sentinel-detection-and-incident-response) | Application logs, detections and incident handling. |
-| [Layered Security Scanning](https://github.com/truthofsource/azure-devsecops-security-scanning) | Trivy, Checkov, TruffleHog and authenticated ZAP. |
+| [Azure DevSecOps CI/CD Security Scanning with Trivy, Checkov, TruffleHog and OWASP ZAP](https://github.com/truthofsource/azure-devsecops-security-scanning) | Scan secrets, infrastructure, container images and signed-in application routes before release. |
 | [Artifact Promotion & Verified Release](https://github.com/truthofsource/azure-artifact-promotion-and-release) | Build once, verify exact packages and prepare rollback. |
 | [Azure SQL Backup & Point-in-Time Recovery](https://github.com/truthofsource/azure-sql-backup-and-recovery) | Restore a database to an earlier point in time and validate recovery in isolation. |
 | [Hybrid Hub-and-Spoke Networking with AWS Transit Gateway and Site-to-Site VPN](https://github.com/truthofsource/aws-hybrid-transit-gateway) | Verify private connectivity, return routes and isolation between spokes. |
-| [AWS Disaster Recovery with Cross-Region Backups and Recovery Time Testing](https://github.com/truthofsource/aws-cross-region-backup-recovery) | Measure usable recovery and reconcile missing acknowledged writes. |
+| [Building a RHEL 9 Golden AMI with EC2 Image Builder](https://github.com/truthofsource/aws-rhel-golden-ami) | Build and test a RHEL 9 AMI with EC2 Image Builder and verify its backing snapshot. |
 
 ## Projects by cloud and domain
 
@@ -106,7 +106,7 @@
 | --- | --- |
 | [Windows 11 STIG Hardening with PowerShell and Tenable](https://github.com/truthofsource/azure-windows-11-stig-hardening) | Verify eleven Windows 11 STIG controls through manual changes, rollback, PowerShell remediation and Tenable audits. |
 | [RHEL 9 STIG Hardening with Tenable and Bash](https://github.com/truthofsource/rhel9-stig-hardening) | Verify eleven Linux security controls through manual remediation, rollback and repeatable Bash fixes. |
-| [Layered Security Scanning: Trivy, Checkov, TruffleHog and OWASP ZAP](https://github.com/truthofsource/azure-devsecops-security-scanning) | Check for leaked passwords, unsafe cloud settings, insecure software and website access problems. |
+| [Azure DevSecOps CI/CD Security Scanning with Trivy, Checkov, TruffleHog and OWASP ZAP](https://github.com/truthofsource/azure-devsecops-security-scanning) | Check for leaked passwords, unsafe cloud settings, insecure software and website access problems. |
 | [Azure Malware Scanning & File Quarantine](https://github.com/truthofsource/secure-serverless-document-processing) | Keep uploaded files unavailable until the correct file version passes its malware check. |
 | [AI-Assisted Terraform Remediation](https://github.com/truthofsource/azure-ai-assisted-terraform-remediation) | Review storage findings and verify a human-approved saved plan. |
 
