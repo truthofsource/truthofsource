@@ -28,7 +28,7 @@
 | [Azure DevSecOps CI/CD Security Scanning with Trivy, Checkov, TruffleHog and OWASP ZAP](https://github.com/truthofsource/azure-devsecops-security-scanning) | Scan secrets, infrastructure, container images and signed-in application routes before release. |
 | [Artifact Promotion & Verified Release](https://github.com/truthofsource/azure-artifact-promotion-and-release) | Build once, verify exact packages and prepare rollback. |
 | [Azure SQL Backup & Point-in-Time Recovery](https://github.com/truthofsource/azure-sql-backup-and-recovery) | Restore a database to an earlier point in time and validate recovery in isolation. |
-| [Hybrid Hub-and-Spoke Networking with AWS Transit Gateway and Site-to-Site VPN](https://github.com/truthofsource/aws-hybrid-transit-gateway) | Verify private connectivity, return routes and isolation between spokes. |
+| [Hybrid Hub-and-Spoke Networking with AWS Transit Gateway and Site-to-Site VPN](https://github.com/truthofsource/aws-hybrid-transit-gateway) | Trace a private HTTP request and verify spoke isolation after a route change. |
 | [Building a RHEL 9 Golden AMI with EC2 Image Builder](https://github.com/truthofsource/aws-rhel-golden-ami) | Build and test a RHEL 9 AMI with EC2 Image Builder and verify its backing snapshot. |
 
 ## Projects by cloud and domain
@@ -127,37 +127,37 @@
 | Project | Focus |
 | --- | --- |
 | [AWS Non-Human Identity (NHI) Access Reviews with SailPoint IIQ](https://github.com/truthofsource/aws-workload-access-certification) | Review AWS workload permissions in SailPoint IIQ, then verify which permissions the non-human identity (NHI) retains after an operator applies the decision in AWS. |
-| [AWS Landing Zone with Control Tower and IAM Identity Center](https://github.com/truthofsource/aws-account-and-iam-foundation) | Compare human, Jenkins and application permissions with allowed and denied operations. |
-| [Dynamic Database Credentials and Lease Revocation with HashiCorp Vault](https://github.com/truthofsource/aws-vault-dynamic-credentials) | Revoke a database lease and test both an open connection and a fresh login. |
-| [Zero-Trust Service Networking with Istio and Mutual TLS](https://github.com/truthofsource/aws-eks-istio-service-authorization) | Test mutual TLS and workload authorization separately. |
+| [AWS Landing Zone and Role-Based Access with Control Tower and IAM Identity Center](https://github.com/truthofsource/aws-account-and-iam-foundation) | Compare human and workload permissions, then verify what changes when access is removed. |
+| [Dynamic PostgreSQL Credentials on EC2 with HashiCorp Vault](https://github.com/truthofsource/aws-vault-dynamic-credentials) | Revoke a database lease and compare an open PostgreSQL session with a new login. |
+| [Zero-Trust Networking on Amazon EKS with Istio and Mutual TLS](https://github.com/truthofsource/aws-eks-istio-service-authorization) | Separate encrypted connections from service permissions using two Kubernetes identities. |
 
 #### Networking, infrastructure and governance
 
 | Project | Focus |
 | --- | --- |
-| [Hybrid Hub-and-Spoke Networking with AWS Transit Gateway and Site-to-Site VPN](https://github.com/truthofsource/aws-hybrid-transit-gateway) | Verify private connectivity, return routes and isolation between spokes. |
+| [Hybrid Hub-and-Spoke Networking with AWS Transit Gateway and Site-to-Site VPN](https://github.com/truthofsource/aws-hybrid-transit-gateway) | Trace a private HTTP request and verify spoke isolation after a route change. |
 | [Reusable Terraform Modules with OPA Policy-as-Code Guardrails](https://github.com/truthofsource/aws-terraform-network-guardrails) | Use Open Policy Agent (OPA) and Rego to reject Terraform plans with missing tags or public SSH access. |
-| [AWS Cost Optimization with FinOps Reporting and Cleanup Planning](https://github.com/truthofsource/aws-finops-reporting-safe-cleanup) | Reconcile estimated charges and check which resources qualify for retirement. |
+| [AWS FinOps with Cost Explorer, Terraform Tag Checks and EBS Cleanup](https://github.com/truthofsource/aws-finops-reporting-safe-cleanup) | Reconcile estimated charges and identify which unattached EBS volumes are safe to retire. |
 
 #### Containers and delivery
 
 | Project | Focus |
 | --- | --- |
 | [Building a RHEL 9 Golden AMI with EC2 Image Builder](https://github.com/truthofsource/aws-rhel-golden-ami) | Build and test a RHEL 9 AMI with EC2 Image Builder and verify its backing snapshot. |
-| [GitOps on Amazon EKS with Argo CD and Pod Identity](https://github.com/truthofsource/aws-eks-gitops-workload-identity) | Reconcile deployments from Git and scope AWS permissions to a service account. |
-| [Blue-Green and Canary Deployments on Amazon EKS with Argo Rollouts](https://github.com/truthofsource/aws-eks-progressive-delivery) | Compare manual promotion with a canary evaluated on real request samples. |
-| [Jenkins Artifact Delivery](https://github.com/truthofsource/aws-jenkins-artifact-troubleshooting) | Trace a missing build parameter and verify the S3 artifact byte for byte. |
-| [Docker Troubleshooting on EC2](https://github.com/truthofsource/aws-docker-container-troubleshooting) | Distinguish listener, storage, scrape and memory failures with independent probes. |
+| [GitOps on Amazon EKS with Argo CD, Pod Identity and S3](https://github.com/truthofsource/aws-eks-gitops-workload-identity) | Revert a deployment in Git and check pod access to S3 separately from human access to EKS. |
+| [Blue-Green and Canary Releases on EKS with Argo Rollouts and Prometheus](https://github.com/truthofsource/aws-eks-progressive-delivery) | Compare manual promotion with canary decisions based on successful application responses. |
+| [Jenkins on EC2 with S3 Artifact Delivery and Integrity Checks](https://github.com/truthofsource/aws-jenkins-artifact-troubleshooting) | Diagnose a missing Jenkins parameter, verify S3 delivery and check the instance role’s access limits. |
+| [Docker Compose Troubleshooting on EC2 with Prometheus and Grafana](https://github.com/truthofsource/aws-docker-container-troubleshooting) | Diagnose listener, disk, monitoring and memory failures with independent container checks. |
 
 #### Reliability, observability and recovery
 
 | Project | Focus |
 | --- | --- |
 | [Three-Tier Web Application Architecture on AWS](https://github.com/truthofsource/aws-three-tier-web-architecture) | Trace requests through three tiers on EC2, roll back a release and verify web-tier failover. |
-| [Application Observability and SLOs with Prometheus and Grafana](https://github.com/truthofsource/aws-application-observability-slos) | Measure response correctness and latency across an application and its database. |
-| [Event-Driven Service Recovery with CloudWatch and Systems Manager](https://github.com/truthofsource/aws-event-driven-service-repair) | Deduplicate repair requests and verify service health after dispatch. |
-| [AWS Disaster Recovery with Cross-Region Backups and Recovery Time Testing](https://github.com/truthofsource/aws-cross-region-backup-recovery) | Measure usable recovery and reconcile missing acknowledged writes. |
-| [Multi-Region Active-Active Architecture on AWS](https://github.com/truthofsource/aws-multi-region-active-active-architecture) | Exercise regional availability and inspect competing writes across replicas. |
+| [Application SLOs with OpenTelemetry, Prometheus and Grafana on AWS](https://github.com/truthofsource/aws-application-observability-slos) | Measure the four golden signals and correlate a failed API request with PostgreSQL traces and logs. |
+| [AWS Service Recovery with CloudWatch, EventBridge and Systems Manager](https://github.com/truthofsource/aws-event-driven-service-repair) | Prevent duplicate restarts and verify recovery with an independent application check. |
+| [AWS Cross-Region Disaster Recovery with AWS Backup, RDS and EBS](https://github.com/truthofsource/aws-cross-region-backup-recovery) | Measure PostgreSQL and EBS recovery time and identify a missing acknowledged write. |
+| [Active-Active APIs with AWS Lambda and DynamoDB Global Tables](https://github.com/truthofsource/aws-multi-region-active-active-architecture) | Compare regional API availability and conflicting writes across two DynamoDB replicas. |
 
 ### Hybrid identity projects
 
