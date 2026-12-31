@@ -104,8 +104,8 @@
 
 | Project | Focus |
 | --- | --- |
-| [Windows 11 STIG Hardening with PowerShell and Tenable](https://github.com/truthofsource/azure-windows-11-stig-hardening) | Verify eleven Windows 11 STIG controls through manual changes, rollback, PowerShell remediation and Tenable audits. |
-| [RHEL 9 STIG Hardening with Tenable and Bash](https://github.com/truthofsource/rhel9-stig-hardening) | Verify eleven Linux security controls through manual remediation, rollback and repeatable Bash fixes. |
+| [Windows 11 STIG Hardening with Tenable Nessus and PowerShell](https://github.com/truthofsource/azure-windows-11-stig-hardening) | Verify 11 Windows policies across a reboot, rollback and repeat PowerShell runs. |
+| [RHEL 9 STIG Hardening with Bash and Tenable Agent Audits](https://github.com/truthofsource/rhel9-stig-hardening) | Verify 11 RHEL controls through rollback, repeat Bash runs and four agent audits. |
 | [Azure DevSecOps CI/CD Security Scanning with Trivy, Checkov, TruffleHog and OWASP ZAP](https://github.com/truthofsource/azure-devsecops-security-scanning) | Check for leaked passwords, unsafe cloud settings, insecure software and website access problems. |
 | [Azure Malware Scanning & File Quarantine](https://github.com/truthofsource/secure-serverless-document-processing) | Keep uploaded files unavailable until the correct file version passes its malware check. |
 | [AI-Assisted Terraform Remediation](https://github.com/truthofsource/azure-ai-assisted-terraform-remediation) | Review storage findings and verify a human-approved saved plan. |
