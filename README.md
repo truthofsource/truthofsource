@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  I build and operate cloud platforms that connect identity, networking, infrastructure and business applications.
-  My work focuses on secure access, repeatable delivery and practical systems that make everyday operations easier.
+  I build Azure and AWS platforms, automate access management and troubleshoot cloud applications.
+  My projects show how I verify changes, investigate failures and recover services.
 </p>
 
 <p align="center">Nashville, Tennessee · Azure &amp; AWS</p>
@@ -16,40 +16,38 @@
   <a href="mailto:kingsleycoku@gmail.com">kingsleycoku@gmail.com</a>
 </p>
 
-## Featured Projects
+[Featured projects](#featured-projects) · [Project directory](#projects-by-cloud-and-domain) · [Tech stack](#tech-stack) · [Certifications](#certifications)
+
+## Featured projects
 
 | Project | Focus |
 | --- | --- |
-| [Microsoft Entra Enterprise Application SSO and Role-Based Access](https://github.com/truthofsource/entra-workforce-application-sso) | Set up workforce single sign-on and verify who can read a protected API. |
-| [SailPoint IdentityIQ Access Governance](https://github.com/truthofsource/sailpoint-identityiq-access-governance) | Review conflicting invoice roles and verify the resulting access in Active Directory. |
-| [CyberArk Privileged Access and Recovery](https://github.com/truthofsource/cyberark-privileged-access-and-recovery) | Verify Safe permissions, review recorded privileged sessions, and check an isolated Digital Vault restore. |
-| [Azure Hub-and-Spoke Networking](https://github.com/truthofsource/azure-hub-spoke-networking) | Network layout, private access and DNS troubleshooting. |
-| [Sentinel Detection & Incident Response](https://github.com/truthofsource/azure-sentinel-detection-and-incident-response) | Application logs, detections and incident handling. |
-| [Azure DevSecOps CI/CD Security Scanning with Trivy, Checkov, TruffleHog and OWASP ZAP](https://github.com/truthofsource/azure-devsecops-security-scanning) | Scan secrets, infrastructure, container images and signed-in application routes before release. |
-| [Artifact Promotion & Verified Release](https://github.com/truthofsource/azure-artifact-promotion-and-release) | Build once, verify exact packages and prepare rollback. |
-| [Azure SQL Backup & Point-in-Time Recovery](https://github.com/truthofsource/azure-sql-backup-and-recovery) | Restore a database to an earlier point in time and validate recovery in isolation. |
-| [Hybrid Hub-and-Spoke Networking with AWS Transit Gateway and Site-to-Site VPN](https://github.com/truthofsource/aws-hybrid-transit-gateway) | Trace a private HTTP request and verify spoke isolation after a route change. |
-| [Building a RHEL 9 Golden AMI with EC2 Image Builder](https://github.com/truthofsource/aws-rhel-golden-ami) | Build and test a RHEL 9 AMI with EC2 Image Builder and verify its backing snapshot. |
+| [Microsoft Entra SSO and App Roles](https://github.com/truthofsource/entra-workforce-application-sso) | Verify which staff can sign in and read a protected API. |
+| [SailPoint IdentityIQ Access Governance](https://github.com/truthofsource/sailpoint-identityiq-access-governance) | Resolve conflicting invoice roles and verify access in Active Directory. |
+| [CyberArk Privileged Access and Recovery](https://github.com/truthofsource/cyberark-privileged-access-and-recovery) | Check Safe permissions, review recorded sessions and verify a Vault restore. |
+| [Azure Hub-and-Spoke Networking](https://github.com/truthofsource/azure-hub-spoke-networking) | Trace private connections and troubleshoot DNS between networks. |
+| [Sentinel Detection & Incident Response](https://github.com/truthofsource/azure-sentinel-detection-and-incident-response) | Follow an application event from log collection to incident response. |
+| [Azure DevSecOps and CI/CD Security Scanning](https://github.com/truthofsource/azure-devsecops-security-scanning) | Scan code, infrastructure, images and application routes with TruffleHog, Checkov, Trivy and OWASP ZAP. |
+| [Artifact Promotion & Verified Release](https://github.com/truthofsource/azure-artifact-promotion-and-release) | Promote the same verified packages and prepare a rollback. |
+| [Azure SQL Backup & Point-in-Time Recovery](https://github.com/truthofsource/azure-sql-backup-and-recovery) | Restore an isolated database and verify the recovered data. |
+| [AWS Transit Gateway and Site-to-Site VPN](https://github.com/truthofsource/aws-hybrid-transit-gateway) | Trace a private request and verify spoke isolation after a route change. |
+| [RHEL 9 Golden AMI with EC2 Image Builder](https://github.com/truthofsource/aws-rhel-golden-ami) | Build and test a RHEL 9 image and verify its backing snapshot. |
 
 ## Projects by cloud and domain
 
-[Azure](#azure-projects) · [AWS](#aws-projects) · [Hybrid identity](#hybrid-identity-projects) · [SailPoint](#sailpoint-projects) · [CyberArk](#cyberark-projects)
+[Azure](#azure-projects) · [AWS](#aws-projects) · [Hybrid identity](#hybrid-identity-projects) · [SailPoint](#sailpoint-projects) · [CyberArk](#cyberark-projects) · [On-premises](#on-premises-infrastructure)
 
 ### Azure projects
 
-#### Identity and Access
+#### Identity, networking and governance
 
 | Project | Focus |
 | --- | --- |
 | [Microsoft Entra Enterprise Application SSO and Role-Based Access](https://github.com/truthofsource/entra-workforce-application-sso) | Register the portal and API, assign users and groups to app roles, and verify allowed and denied access. |
-
-#### Networking
-
-| Project | Focus |
-| --- | --- |
 | [Azure Hub-and-Spoke Networking](https://github.com/truthofsource/azure-hub-spoke-networking) | Separate application networks while keeping shared connections organized. |
+| [Azure Cost Visibility, Tagging and FinOps](https://github.com/truthofsource/azure-cost-visibility-tagging-and-finops) | Explain spending, connect resources to owners and review cost-saving changes before making them. |
 
-#### Infrastructure and Delivery
+#### Infrastructure and delivery
 
 | Project | Focus |
 | --- | --- |
@@ -59,14 +57,8 @@
 | [Artifact Promotion & Verified Release](https://github.com/truthofsource/azure-artifact-promotion-and-release) | Promote the verified API/web packages without rebuilding, with a checked rollback path. |
 | [Jira Service Intake and Change Management](https://github.com/truthofsource/jira-service-intake-and-change-management) | Trace staff requests through engineering handoff, Azure investigation and verified production release. |
 | [Reusable Terraform Modules and Safe Infrastructure Adoption](https://github.com/truthofsource/terraform-modules-and-safe-adoption) | Reuse cloud setup patterns without accidentally replacing the resources already in use. |
-| [Container Lifecycle on Azure: the CareBridge Worker](https://github.com/truthofsource/azure-container-lifecycle) | Follow a report worker from its code and Dockerfile to image checks, registry storage and deployment. |
+| [Container Lifecycle on Azure](https://github.com/truthofsource/azure-container-lifecycle) | Follow a report worker from its code and Dockerfile to image checks, registry storage and deployment. |
 | [Backstage Developer Portal on Azure](https://github.com/truthofsource/azure-backstage-developer-portal) | Help engineers find systems, their owners, operating instructions and release information. |
-
-#### FinOps and Governance
-
-| Project | Focus |
-| --- | --- |
-| [Azure Cost Visibility, Tagging and FinOps](https://github.com/truthofsource/azure-cost-visibility-tagging-and-finops) | Explain spending, connect resources to owners and review cost-saving changes before making them. |
 
 #### Applications and AI
 
@@ -77,40 +69,29 @@
 | [Secure RAG AI Chatbot](https://github.com/truthofsource/secure-rag-ai-chatbot) | Help staff find trusted information and get cited AI answers from documents they are allowed to read. |
 | [Azure AI Inventory Tracker](https://github.com/truthofsource/azure-ai-inventory-tracker) | Track sales and shipments, prevent duplicate stock deductions, and draft restock recommendations with Azure OpenAI. |
 | [AI-Assisted Employee Badge Generation (Python)](https://github.com/truthofsource/employee-badge-generation-python) | Turn authorized employee photos into consistent, print-ready badges with AI-assisted portrait preparation. |
-| [Deploying React with Azure Static Web Apps](https://github.com/truthofsource/azure-react-static-web-apps) | Build the website once, then give each environment its own connection settings. |
 
-#### Integration and Automation
+#### Integration, automation and data pipelines
 
 | Project | Focus |
 | --- | --- |
-| [Dropbox to Azure Document Intake](https://github.com/truthofsource/dropbox-to-azure-document-intake) | Design an ETL pipeline that loads Dropbox files into private Azure storage, checks them for malware, and extracts text for authorized staff. |
+| [Dropbox to Azure Document Intake](https://github.com/truthofsource/dropbox-to-azure-document-intake) | Build an ETL pipeline for private storage, malware checks and text extraction. |
 | [Email Document Ingestion with Azure Logic Apps (Python)](https://github.com/truthofsource/azure-document-ingestion-python) | Automatically file selected email attachments and record where they came from. |
 | [Fowler Background Report Retrieval](https://github.com/truthofsource/fowler-background-report-retrieval) | Find the exact existing report, preserve its PDFs and recover interrupted saves with protected evidence access. |
 | [Gmail API Access and Provider MFA Recovery](https://github.com/truthofsource/gmail-api-access-and-mfa-recovery) | Help restore a business connection using the right email verification code. |
-
-#### Data Pipelines and Analytics
-
-| Project | Focus |
-| --- | --- |
 | [Azure Databricks Medallion Data Lake](https://github.com/truthofsource/azure-databricks-medallion-data-lake) | Use Azure Data Factory and Databricks to group duplicate document revisions and produce reporting tables with PySpark and Delta Lake. |
 
-#### Monitoring and Detection
+#### Security scanning, hardening and detection
 
 | Project | Focus |
 | --- | --- |
 | [Sentinel Detection & Incident Response](https://github.com/truthofsource/azure-sentinel-detection-and-incident-response) | Collect application security logs, investigate detections and exercise incident response. |
-
-#### Security Testing and Malware Protection
-
-| Project | Focus |
-| --- | --- |
 | [Windows 11 STIG Hardening with Tenable Nessus and PowerShell](https://github.com/truthofsource/azure-windows-11-stig-hardening) | Verify 11 Windows policies across a reboot, rollback and repeat PowerShell runs. |
 | [RHEL 9 STIG Hardening with Bash and Tenable Agent Audits](https://github.com/truthofsource/rhel9-stig-hardening) | Verify 11 RHEL controls through rollback, repeat Bash runs and four agent audits. |
-| [Azure DevSecOps CI/CD Security Scanning with Trivy, Checkov, TruffleHog and OWASP ZAP](https://github.com/truthofsource/azure-devsecops-security-scanning) | Check for leaked passwords, unsafe cloud settings, insecure software and website access problems. |
+| [Azure DevSecOps CI/CD Security Scanning with Trivy, Checkov, TruffleHog and OWASP ZAP](https://github.com/truthofsource/azure-devsecops-security-scanning) | Check for exposed secrets, infrastructure misconfigurations, vulnerable images and application issues. |
 | [Azure Malware Scanning & File Quarantine](https://github.com/truthofsource/secure-serverless-document-processing) | Keep uploaded files unavailable until the correct file version passes its malware check. |
 | [AI-Assisted Terraform Remediation](https://github.com/truthofsource/azure-ai-assisted-terraform-remediation) | Review storage findings and verify a human-approved saved plan. |
 
-#### Storage, Data Protection and Recovery
+#### Migration, data protection and recovery
 
 | Project | Focus |
 | --- | --- |
@@ -118,7 +99,7 @@
 | [VMware ESXi to Azure Migration and Recovery](https://github.com/truthofsource/esxi-to-azure-migration-and-recovery) | Trace an ESXi migration through cutover reconciliation, isolated restore and Azure Backup verification. |
 | [Azure Key Vault Encryption Wrapper](https://github.com/truthofsource/azure-envelope-encryption) | Protect sensitive fields even if someone obtains a copy of the stored records. |
 | [Azure Backup & Recovery Engineering](https://github.com/truthofsource/azure-backup-and-recovery) | Recover the records, files, keys and settings the application needs to work. |
-| [Azure SQL Backup & Point-in-Time Recovery](https://github.com/truthofsource/azure-sql-backup-and-recovery) | Prepare to restore the database without putting the current records at risk. |
+| [Azure SQL Backup & Point-in-Time Recovery](https://github.com/truthofsource/azure-sql-backup-and-recovery) | Verify a point-in-time restore without overwriting the live database. |
 
 ### AWS projects
 
@@ -126,10 +107,11 @@
 
 | Project | Focus |
 | --- | --- |
-| [AWS Non-Human Identity (NHI) Access Reviews with SailPoint IIQ](https://github.com/truthofsource/aws-workload-access-certification) | Review AWS workload permissions in SailPoint IIQ, then verify which permissions the non-human identity (NHI) retains after an operator applies the decision in AWS. |
 | [AWS Landing Zone and Role-Based Access with Control Tower and IAM Identity Center](https://github.com/truthofsource/aws-account-and-iam-foundation) | Compare human and workload permissions, then verify what changes when access is removed. |
 | [Dynamic PostgreSQL Credentials on EC2 with HashiCorp Vault](https://github.com/truthofsource/aws-vault-dynamic-credentials) | Revoke a database lease and compare an open PostgreSQL session with a new login. |
 | [Zero-Trust Networking on Amazon EKS with Istio and Mutual TLS](https://github.com/truthofsource/aws-eks-istio-service-authorization) | Separate encrypted connections from service permissions using two Kubernetes identities. |
+
+See also [SailPoint access reviews for AWS workloads](#sailpoint-projects).
 
 #### Networking, infrastructure and governance
 
@@ -172,26 +154,24 @@
 
 | Project | Focus |
 | --- | --- |
-| [Active Directory employee lifecycle](https://github.com/truthofsource/active-directory-employee-lifecycle) | Verify onboarding, department transfers and offboarding against the same Active Directory account. |
+| [Active Directory Employee Lifecycle](https://github.com/truthofsource/active-directory-employee-lifecycle) | Verify onboarding, department transfers and offboarding against the same Active Directory account. |
 | [Private PKI with Active Directory Certificate Services](https://github.com/truthofsource/ad-cs-private-pki) | Verify certificate issuance, revocation and offline root CA recovery with Active Directory Certificate Services. |
 | [Hybrid Identity Provisioning with Microsoft Entra Cloud Sync](https://github.com/truthofsource/entra-hybrid-cloud-sync) | Validate scoped provisioning, troubleshoot failed exports and verify offboarding across AD and Microsoft Entra ID. |
 
-#### SailPoint projects
+### SailPoint projects
 
 | Project | Focus |
 | --- | --- |
 | [SailPoint IdentityIQ Access Governance](https://github.com/truthofsource/sailpoint-identityiq-access-governance) | Detect conflicting invoice roles and verify the reviewer’s decision in Active Directory. |
-| [AWS Non-Human Identity (NHI) Access Reviews with SailPoint IIQ](https://github.com/truthofsource/aws-workload-access-certification) | Review AWS workload permissions in SailPoint IIQ, then verify which permissions the non-human identity (NHI) retains after an operator applies the decision in AWS. |
+| [AWS Non-Human Identity (NHI) Access Reviews with SailPoint IIQ](https://github.com/truthofsource/aws-workload-access-certification) | Review AWS workload permissions in SailPoint IIQ and verify access after an operator applies the decision. |
 
-#### CyberArk projects
+### CyberArk projects
 
 | Project | Focus |
 | --- | --- |
 | [CyberArk Privileged Access and Recovery](https://github.com/truthofsource/cyberark-privileged-access-and-recovery) | Exercise Safe permissions and verify evidence from an isolated Vault restore. |
 
 ### On-premises infrastructure
-
-#### On-premises storage and recovery
 
 | Project | Focus |
 | --- | --- |
@@ -263,38 +243,32 @@
   <img alt="SQL" src="https://img.shields.io/badge/SQL-00618A?style=flat-square" />
 </p>
 
+<details>
+<summary>Additional tools and engineering practices</summary>
+
 | Area | Tools and practices |
 | --- | --- |
 | Identity & access | Entra ID, Microsoft Graph, MSAL, OAuth 2.0, OIDC, SSO, application roles, RBAC, joiner/mover/leaver automation |
 | Cloud networking | Hub-and-spoke VNets, VNet peering, subnet segmentation, NSGs, Private Link, Azure Private DNS, service endpoints, DNS/TLS troubleshooting |
 | Workload security | Managed identities, OIDC federation, scoped Azure permissions, Azure Key Vault, HashiCorp Vault, encryption and audit logging |
 | Cloud & applications | Azure Functions, Azure SQL, Blob/Queue Storage, Logic Apps, Event Grid, React/TypeScript, Node.js, REST APIs |
-| Delivery & security testing | GitHub Actions, Terraform, Docker, ACR, Trivy, Checkov, TruffleHog, OWASP ZAP, SBOMs, verified artifact promotion and rollback |
+| Delivery & security scanning | GitHub Actions, Terraform, Docker, ACR, Trivy, Checkov, TruffleHog, OWASP ZAP, SBOMs, verified artifact promotion and rollback |
 | Data protection & security monitoring | Envelope encryption, AES-256-GCM, RSA-OAEP-256 key wrapping, Defender for Storage, Defender for Cloud posture reviews, storage/Key Vault audit logs |
 | Operations & recovery | Application Insights, Log Analytics, KQL, PowerShell, Python, Azure CLI, Linux, backup/restore testing and runbooks |
 | AWS identity and networking | IAM Identity Center, STS, Control Tower, Transit Gateway, Site-to-Site VPN, VPC Flow Logs |
 | AWS applications and data | EC2, EKS Pod Identity, API Gateway, Lambda, S3, DynamoDB global tables, RDS PostgreSQL |
 | Platform delivery and reliability | Jenkins, Docker Compose, Argo CD, Argo Rollouts, Istio, Open Policy Agent, Prometheus, Grafana |
 | AWS operations and recovery | CloudWatch, EventBridge, Systems Manager, AWS Backup, Cost Explorer |
-| Hybrid identity | Active Directory, SailPoint IdentityIQ, CyberArk Digital Vault and Privileged Session Manager |
 
-## Networking and security
-
-- **Network segmentation:** Designed hub-and-spoke connectivity, VNet peering and separate workload subnets, with NSGs controlling permitted traffic.
-- **Private service access:** Configured private endpoints and Azure Private DNS for selected SQL and storage paths. Troubleshot name resolution, routing, TLS and service permissions as separate parts of the connection.
-- **Keyless access:** Used managed identities and scoped roles for application access to Azure services, plus GitHub Actions OIDC federation for deployments without stored cloud passwords.
-- **Encryption and key custody:** Built envelope encryption with AES-256-GCM and Key Vault-backed RSA-OAEP-256 key wrapping for sensitive employee and payroll fields, with retained key versions supporting historical records.
-- **Malware-controlled uploads:** Connected Defender for Storage scan results to Event Grid, queues and a dedicated processor. Restricted previews and downloads until the result matched the stored file and its authorized record.
-- **Posture review and investigations:** Reviewed Defender for Cloud recommendations and resource configuration. Used Application Insights, Log Analytics, KQL and storage/Key Vault audit logs to investigate authentication, access and processing failures.
+</details>
 
 ## Engineering highlights
 
-- **Identity lifecycle and application access:** Automated employee account provisioning with Microsoft Graph and integrated Entra ID sign-in with server-side token, role and record-ownership checks.
-- **Secure cloud delivery:** Used GitHub Actions OIDC federation, scoped cloud permissions and reusable Terraform modules. Added vulnerability and secret scanning, verified artifact promotion and rehearsed rollback.
-- **Protected employee records:** Implemented encrypted sensitive fields, private document handling, malware-scan gates and electronic W-4 signing with protected PDFs and separate applicant/staff access.
-- **Business operations automation:** Built timesheet and shift-note review, attendance notifications, provider report imports and recovery paths. Added Shift Notes in response to a state survey finding about incomplete documentation.
-- **AI-assisted employee badges:** Built portrait preparation, fixed-template badge rendering, printing, issuance, reprints, revocation and protected employee downloads.
-- **Engineering knowledge and recovery:** Created an Entra-protected Backstage portal with TechDocs, scoped GitHub Apps, backup procedures and an on-demand VM operating model.
+- Automated onboarding and access changes with Microsoft Graph, Entra ID and Active Directory.
+- Used private endpoints and private DNS to connect applications to Azure SQL and storage.
+- Encrypted sensitive fields before database storage and held uploads until the matching file version passed malware scanning.
+- Used GitHub Actions and OIDC to deploy verified artifacts without storing long-lived cloud credentials.
+- Investigated service failures using Application Insights, Log Analytics and KQL.
 
 ## Certifications
 
@@ -307,8 +281,3 @@
 | Terraform Associate | HashiCorp |
 | Security+ | CompTIA |
 | CCNA | Cisco |
-
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/kingsley-oku-783a113b5/) · [GitHub](https://github.com/truthofsource) · [kingsleycoku@gmail.com](mailto:kingsleycoku@gmail.com)
