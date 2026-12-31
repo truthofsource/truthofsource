@@ -136,7 +136,7 @@
 | Project | Focus |
 | --- | --- |
 | [Hybrid Hub-and-Spoke Networking with AWS Transit Gateway and Site-to-Site VPN](https://github.com/truthofsource/aws-hybrid-transit-gateway) | Verify private connectivity, return routes and isolation between spokes. |
-| [Reusable Terraform Modules with Policy-as-Code Guardrails](https://github.com/truthofsource/aws-terraform-network-guardrails) | Evaluate network policy and diagnose a regional quota that stopped provisioning. |
+| [Reusable Terraform Modules with OPA Policy-as-Code Guardrails](https://github.com/truthofsource/aws-terraform-network-guardrails) | Use Open Policy Agent (OPA) and Rego to reject Terraform plans with missing tags or public SSH access. |
 | [AWS Cost Optimization with FinOps Reporting and Cleanup Planning](https://github.com/truthofsource/aws-finops-reporting-safe-cleanup) | Reconcile estimated charges and check which resources qualify for retirement. |
 
 #### Containers and delivery
