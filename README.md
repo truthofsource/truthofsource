@@ -88,7 +88,7 @@
 | [Fowler Background Report Retrieval](https://github.com/truthofsource/fowler-background-report-retrieval) | Find the exact existing report, preserve its PDFs and recover interrupted saves with protected evidence access. |
 | [Gmail API Access and Provider MFA Recovery](https://github.com/truthofsource/gmail-api-access-and-mfa-recovery) | Help restore a business connection using the right email verification code. |
 
-#### Data Engineering and Analytics
+#### Data Pipelines and Analytics
 
 | Project | Focus |
 | --- | --- |
