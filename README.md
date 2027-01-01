@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  I build Azure and AWS platforms, automate access management and troubleshoot cloud applications.
-  My projects show how I verify changes, investigate failures and recover services.
+  I design, build and operate cloud infrastructure across Azure, AWS and hybrid environments, with a focus on identity, networking, security and automation.
+  My work helps organizations modernize infrastructure, reduce operational risk and improve reliability through infrastructure as code and DevSecOps practices.
 </p>
 
 <p align="center">Nashville, Tennessee · Azure &amp; AWS</p>
